@@ -1,0 +1,6 @@
+.pixi/
+.jupyterlite.doit.db
+_output/
+/_site/
+.ipynb_checkpoints/
+.DS_Store
