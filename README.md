@@ -5,10 +5,68 @@ in your browser, with nothing to install: R runs in
 [JupyterLite](https://jupyterlite.readthedocs.io), with the
 [xeus-r](https://github.com/jupyter-xeus/xeus-r) kernel.
 
-| Notebook | Article |
-| --- | --- |
-| [xeus-r 1.0.0](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=xeus-r.ipynb) | xeus-r 1.0.0: your cells run in R's own console |
-| [Color palettes](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=palettes.ipynb) | hera 1.0.0: extend Jupyter from R |
+| Notebook | Release | R packages it needs |
+| --- | --- | --- |
+| [Color palettes](#color-palettes) | 1.0.0 | hera |
+| [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
+
+Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
+*Run* menu.
+
+## The notebooks
+
+### Color palettes
+
+Teach the notebook to show a color palette as its colors, with hera's
+`mime_types()` and `mime_bundle()`. From the article *hera 1.0.0: extend Jupyter from R*.
+
+**In your browser**: [open it in JupyterLite](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=palettes.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge palettes-demo
+cd palettes-demo
+pixi add xeus-r=1.0.0 jupyterlab
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/palettes.ipynb
+pixi run jupyter lab palettes.ipynb
+```
+
+It needs hera, which comes with xeus-r.
+
+### xeus-r 1.0.0
+
+A first look at R in a notebook: vectors, lists, data frames, tibbles, and plots
+with base graphics and ggplot2. From the article *xeus-r 1.0.0: your cells run in R's own console*.
+
+**In your browser**: [open it in JupyterLite](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=xeus-r.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge xeus-r-demo
+cd xeus-r-demo
+pixi add xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/xeus-r.ipynb
+pixi run jupyter lab xeus-r.ipynb
+```
+
+It needs dplyr and ggplot2: `r-dplyr` and `r-ggplot2` on conda-forge.
+
+### Use another tool than Pixi
+
+The packages are on conda-forge, so mamba or conda work too. For example:
+
+```bash
+mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2
+mamba activate xeus-r-demo
+jupyter lab
+```
+
+That environment runs all the notebooks above. If JupyterLab asks for a kernel,
+choose **R (xr)**.
 
 To try what is not released yet, see
 [r-jupyter/preview](https://github.com/r-jupyter/preview).
@@ -27,8 +85,10 @@ and publishes them from `main` at `https://r-jupyter.github.io/notebooks/<releas
 
 ## Add a notebook
 
-Put it in the `files/` of its release, and add it to the table above and to
-`index.html`. If it needs another package, add it to `[feature.kernel.dependencies]`
+Put it in the `files/` of its release. Add it to the table above, with a section that
+says how to run it and which packages it needs, to `index.html`, and to the
+[demo notebooks](https://github.com/r-jupyter/r-jupyter.github.io/blob/main/demos.qmd)
+of the website. If it needs another package, add it to `[feature.kernel.dependencies]`
 in `pixi.toml`, from [emscripten-forge](https://prefix.dev/channels/emscripten-forge)
 or conda-forge, and run `pixi lock` in the folder.
 
