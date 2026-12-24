@@ -1,0 +1,15 @@
+# The environment of the notebooks on https://notebook.link: the packages of the
+# kernel environment in 1.0.0/pixi.toml. After a change, make the lock file again:
+#
+#   pixi exec --spec mambajs mambajs create-lock .nblink/environment.yml .nblink/nblink-lock.json
+name: r-jupyter-1-0-0
+channels:
+  - https://prefix.dev/emscripten-forge/6x
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-r=1.0.0
+  - r-hera=1.0.0
+  - r-dplyr
+  - r-ggplot2
+  - r-munsell
+  - r-colorspace

@@ -80,6 +80,15 @@ that release share:
 - `pixi.toml` and `pixi.lock`: the kernel and the packages, locked, so that the
   notebooks keep working as they did when the articles came out.
 
+`.nblink/` is the environment of the latest release's notebooks on
+[notebook.link](https://notebook.link), which opens this repository without a build:
+`environment.yml`, the same packages as in that release's `pixi.toml`, and its lock
+file. After a change, make the lock file again:
+
+```bash
+pixi exec --spec mambajs mambajs create-lock .nblink/environment.yml .nblink/nblink-lock.json
+```
+
 The `publish` workflow builds each folder with JupyterLite, on every pull request,
 and publishes them from `main` at `https://r-jupyter.github.io/notebooks/<release>/`.
 
@@ -93,6 +102,8 @@ in `pixi.toml`, from [emscripten-forge](https://prefix.dev/channels/emscripten-f
 or conda-forge, and run `pixi lock` in the folder.
 
 For a new release, copy the folder of the previous one, and change the versions.
+Change them in `.nblink/environment.yml` too. notebook.link has one environment for the
+repository: links to it name a commit, so that those of older releases keep working.
 
 ## Build it
 
