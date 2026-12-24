@@ -37,8 +37,8 @@ It needs hera, which comes with xeus-r.
 
 ### xeus-r 1.0.0
 
-A first look at R in a notebook: vectors, lists, data frames, tibbles, and plots
-with base graphics and ggplot2. From the article *xeus-r 1.0.0: your cells run in R's own console*.
+A first look at R in a notebook: vectors, lists, data frames, tibbles, plots with
+base graphics and ggplot2, and errors with their traceback. From the article *xeus-r 1.0.0: your cells run in R's own console*.
 
 **In your browser**: [open it in JupyterLite](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=xeus-r.ipynb). The packages are
 already there.
