@@ -1,6 +1,6 @@
 # notebooks
 
-The notebooks of [r-jupyter's articles](https://r-jupyter.github.io/blog/), to run
+The notebooks of [r-jupyter's articles](https://paon.science/blog/), to run
 in your browser, with nothing to install: R runs in
 [JupyterLite](https://jupyterlite.readthedocs.io), with the
 [xeus-r](https://github.com/jupyter-xeus/xeus-r) kernel.
@@ -20,7 +20,7 @@ Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
 Teach the notebook to show a color palette as its colors, with hera's
 `mime_types()` and `mime_bundle()`. From the article *hera 1.0.0: extend Jupyter from R*.
 
-**In your browser**: [open it in JupyterLite](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=palettes.ipynb). The packages are
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=palettes.ipynb). The packages are
 already there.
 
 **On your computer**, with [Pixi](https://pixi.sh):
@@ -40,7 +40,7 @@ It needs hera, which comes with xeus-r.
 A first look at R in a notebook: vectors, lists, data frames, tibbles, plots with
 base graphics and ggplot2, and errors with their traceback. From the article *xeus-r 1.0.0: your cells run in R's own console*.
 
-**In your browser**: [open it in JupyterLite](https://r-jupyter.github.io/notebooks/1.0.0/lab/index.html?path=xeus-r.ipynb). The packages are
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=xeus-r.ipynb). The packages are
 already there.
 
 **On your computer**, with [Pixi](https://pixi.sh):
@@ -90,7 +90,7 @@ pixi exec --spec mambajs mambajs create-lock .nblink/environment.yml .nblink/nbl
 ```
 
 The `publish` workflow builds each folder with JupyterLite, on every pull request,
-and publishes them from `main` at `https://r-jupyter.github.io/notebooks/<release>/`.
+and publishes them from `main` at `https://paon.science/notebooks/<release>/`.
 
 ## Add a notebook
 

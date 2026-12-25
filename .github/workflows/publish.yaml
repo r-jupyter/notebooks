@@ -1,5 +1,5 @@
 # Builds the notebooks with JupyterLite: on pull requests to check them, and on
-# main to publish them at https://r-jupyter.github.io/notebooks/.
+# main to publish them at https://paon.science/notebooks/.
 on:
   push:
     branches: [main]
