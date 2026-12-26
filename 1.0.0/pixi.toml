@@ -26,6 +26,8 @@ platforms = ["emscripten-wasm32"]
 xeus-r = "=1.0.0"
 r-hera = "=1.0.0"
 r-dplyr = "*"
+r-cli = "*"
+r-rlang = "*"
 r-ggplot2 = "*"
 r-munsell = "*"
 r-colorspace = "*"
