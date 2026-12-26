@@ -9,9 +9,11 @@ in your browser, with nothing to install: R runs in
 | --- | --- | --- |
 | [Color palettes](#color-palettes) | 1.0.0 | hera |
 | [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
+| [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
-*Run* menu.
+*Run* menu. For *R errors as panels*, run them one at a time: in JupyterLite,
+running them all stops at the first error.
 
 ## The notebooks
 
@@ -55,12 +57,35 @@ pixi run jupyter lab xeus-r.ipynb
 
 It needs dplyr and ggplot2: `r-dplyr` and `r-ggplot2` on conda-forge.
 
+### R errors as panels
+
+Errors as panels in JupyterLab, with what caused them and the calls that led there,
+and the last one again, with `last_error()`. From the article *R errors as panels:
+jupyterlab-r-errors and jupyter.errors 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=errors.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge errors-demo
+cd errors-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-errors r-jupyter.errors r-dplyr
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/errors.ipynb
+pixi run jupyter lab errors.ipynb
+```
+
+It needs jupyter.errors and dplyr, `r-jupyter.errors` and `r-dplyr` on conda-forge,
+and the JupyterLab extension `jupyterlab-r-errors`.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
 
 ```bash
-mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2
+mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
+  jupyterlab-r-errors r-jupyter.errors
 mamba activate xeus-r-demo
 jupyter lab
 ```
