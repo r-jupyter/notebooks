@@ -9,6 +9,7 @@ in your browser, with nothing to install: R runs in
 | --- | --- | --- |
 | [Color palettes](#color-palettes) | 1.0.0 | hera |
 | [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
+| [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
 *Run* menu.
@@ -55,12 +56,35 @@ pixi run jupyter lab xeus-r.ipynb
 
 It needs dplyr and ggplot2: `r-dplyr` and `r-ggplot2` on conda-forge.
 
+### Notifications from R
+
+What R code says while a cell runs, with JupyterLab's own notifications: news, progress,
+and a question with buttons. From the article *Notifications from R:
+jupyter.notifications and jupyterlab-r-notifications 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=notifications.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge notifications-demo
+cd notifications-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-notifications r-jupyter.notifications
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/notifications.ipynb
+pixi run jupyter lab notifications.ipynb
+```
+
+It needs jupyter.notifications, `r-jupyter.notifications` on conda-forge, and the
+JupyterLab extension `jupyterlab-r-notifications`.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
 
 ```bash
-mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2
+mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
+  jupyterlab-r-notifications r-jupyter.notifications
 mamba activate xeus-r-demo
 jupyter lab
 ```
