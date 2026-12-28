@@ -285,6 +285,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/r-ggplot2-4.0.5-r46h9cad52b_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-gtable-0.3.6-r46hacb3a79_2.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-hera-1.0.0-hc364b38_0.conda
+      - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.display-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-labeling-0.4.3-r46hacb3a79_3.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-lifecycle-1.0.5-r46hacb3a79_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-munsell-0.5.1-r46hacb3a79_3.conda
@@ -1822,6 +1823,21 @@ packages:
   run_exports: {}
   size: 179473
   timestamp: 1798038473740
+- conda: https://prefix.dev/conda-forge/noarch/r-jupyter.display-0.1.0-hc364b38_0.conda
+  sha256: dd162d1047f39a4005cf9475ad0e075ec5dadf019ef2d19af10c7a439de50aef
+  md5: 15190c99c12810439cf11a8cc191292d
+  depends:
+  - r-base >=4.6
+  - r-base64enc
+  - r-hera >=1.0.0
+  - r-htmltools
+  - r-rlang
+  - r-base >=4.6,<4.7.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 174509
+  timestamp: 1798408291366
 - conda: https://prefix.dev/conda-forge/noarch/r-labeling-0.4.3-r46hacb3a79_3.conda
   sha256: 8361f138067ce9a95a7de320812a4e078927745bee9dc018e86e63ffa3ff9c5f
   md5: 375a7aaef38fba320953222e1cb4541c
