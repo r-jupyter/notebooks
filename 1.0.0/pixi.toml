@@ -18,6 +18,7 @@ jupyterlite-core = "*"
 jupyterlite-xeus = "*"
 # JupyterLite takes the JupyterLab extensions installed here.
 jupyterlab-r-notifications = "=0.1.0"
+jupyterlab-r-statusbar = "=0.1.0"
 python = "*"
 
 # What runs in the browser.
@@ -29,6 +30,7 @@ xeus-r = "=1.0.0"
 r-hera = "=1.0.0"
 "r-jupyter.display" = "=0.1.0"
 "r-jupyter.notifications" = "=0.1.0"
+"r-jupyter.statusbar" = "=0.1.0"
 r-dplyr = "*"
 r-htmltools = "*"
 r-ggplot2 = "*"

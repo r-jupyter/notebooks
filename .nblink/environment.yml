@@ -13,6 +13,8 @@ dependencies:
   - r-jupyter.display=0.1.0
   - r-jupyter.notifications=0.1.0
   - jupyterlab-r-notifications=0.1.0
+  - r-jupyter.statusbar=0.1.0
+  - jupyterlab-r-statusbar=0.1.0
   - r-dplyr
   - r-htmltools
   - r-ggplot2

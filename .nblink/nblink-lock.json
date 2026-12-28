@@ -7,6 +7,8 @@
     "r-jupyter.display=0.1.0",
     "r-jupyter.notifications=0.1.0",
     "jupyterlab-r-notifications=0.1.0",
+    "r-jupyter.statusbar=0.1.0",
+    "jupyterlab-r-statusbar=0.1.0",
     "r-dplyr",
     "r-htmltools",
     "r-ggplot2",
@@ -36,6 +38,30 @@
     ]
   },
   "packages": {
+    "jupyterlab-r-statusbar-0.1.0-pyh5ded981_0.conda": {
+      "name": "jupyterlab-r-statusbar",
+      "build": "pyh5ded981_0",
+      "version": "0.1.0",
+      "subdir": "noarch",
+      "channel": "conda-forge",
+      "hash": {
+        "md5": "2897fe4e6c423bfa4ab8cbbff157591d",
+        "sha256": "ab31e3521c9903000b152ecd7d34c9c5f4b3f1229bb4a1f9f6c60596515948e0"
+      },
+      "size": 25290
+    },
+    "r-jupyter.statusbar-0.1.0-hc364b38_0.conda": {
+      "name": "r-jupyter.statusbar",
+      "build": "hc364b38_0",
+      "version": "0.1.0",
+      "subdir": "noarch",
+      "channel": "conda-forge",
+      "hash": {
+        "md5": "6f3af9487651f5eb2b8a0728b84f394c",
+        "sha256": "d5f4408154d148e3ab87c775b9dec1ac86dc1ef2b7d85f532124735bfb1c5fe8"
+      },
+      "size": 97345
+    },
     "jupyterlab-r-notifications-0.1.0-pyh5ded981_0.conda": {
       "name": "jupyterlab-r-notifications",
       "build": "pyh5ded981_0",
@@ -626,5 +652,5 @@
     }
   },
   "pipPackages": {},
-  "id": "3313965492553096"
+  "id": "5374977977963418"
 }

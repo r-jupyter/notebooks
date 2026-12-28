@@ -11,6 +11,7 @@ in your browser, with nothing to install: R runs in
 | [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
 | [Tables and HTML](#tables-and-html) | 1.0.0 | jupyter.display, dplyr |
 | [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
+| [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
 *Run* menu.
@@ -99,13 +100,36 @@ pixi run jupyter lab notifications.ipynb
 It needs jupyter.notifications, `r-jupyter.notifications` on conda-forge, and the
 JupyterLab extension `jupyterlab-r-notifications`.
 
+### R in the status bar
+
+What R code is doing, in JupyterLab's status bar, while a cell runs: a text, a small
+progress bar, and items that go when the function that made them ends. From the article *R
+in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=statusbar.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge statusbar-demo
+cd statusbar-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-statusbar r-jupyter.statusbar
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/statusbar.ipynb
+pixi run jupyter lab statusbar.ipynb
+```
+
+It needs jupyter.statusbar, `r-jupyter.statusbar` on conda-forge, and the JupyterLab
+extension `jupyterlab-r-statusbar`.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
 
 ```bash
 mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
-  r-jupyter.display r-jupyter.notifications jupyterlab-r-notifications
+  r-jupyter.display r-jupyter.notifications jupyterlab-r-notifications \
+  r-jupyter.statusbar jupyterlab-r-statusbar
 mamba activate xeus-r-demo
 jupyter lab
 ```
