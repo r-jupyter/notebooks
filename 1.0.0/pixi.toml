@@ -16,6 +16,8 @@ platforms = ["linux-64", "osx-arm64"]
 jupyter_server = "*"
 jupyterlite-core = "*"
 jupyterlite-xeus = "*"
+# JupyterLite takes the JupyterLab extensions installed here.
+jupyterlab-r-notifications = "=0.1.0"
 python = "*"
 
 # What runs in the browser.
@@ -25,7 +27,10 @@ platforms = ["emscripten-wasm32"]
 [feature.kernel.dependencies]
 xeus-r = "=1.0.0"
 r-hera = "=1.0.0"
+"r-jupyter.display" = "=0.1.0"
+"r-jupyter.notifications" = "=0.1.0"
 r-dplyr = "*"
+r-htmltools = "*"
 r-ggplot2 = "*"
 r-munsell = "*"
 r-colorspace = "*"
