@@ -25,7 +25,9 @@ platforms = ["emscripten-wasm32"]
 [feature.kernel.dependencies]
 xeus-r = "=1.0.0"
 r-hera = "=1.0.0"
+"r-jupyter.display" = "=0.1.0"
 r-dplyr = "*"
+r-htmltools = "*"
 r-ggplot2 = "*"
 r-munsell = "*"
 r-colorspace = "*"

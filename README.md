@@ -9,6 +9,7 @@ in your browser, with nothing to install: R runs in
 | --- | --- | --- |
 | [Color palettes](#color-palettes) | 1.0.0 | hera |
 | [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
+| [Tables and HTML](#tables-and-html) | 1.0.0 | jupyter.display, dplyr |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
 *Run* menu.
@@ -55,12 +56,32 @@ pixi run jupyter lab xeus-r.ipynb
 
 It needs dplyr and ggplot2: `r-dplyr` and `r-ggplot2` on conda-forge.
 
+### Tables and HTML
+
+Data frames, tibbles and matrices as tables, HTML made with htmltools, and a
+representation of your own, with jupyter.display. From the article *jupyter.display 0.1.0: your data frames as tables*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=tables.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge tables-demo
+cd tables-demo
+pixi add xeus-r=1.0.0 jupyterlab r-jupyter.display r-dplyr
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/tables.ipynb
+pixi run jupyter lab tables.ipynb
+```
+
+It needs jupyter.display and dplyr: `r-jupyter.display` and `r-dplyr` on conda-forge.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
 
 ```bash
-mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2
+mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 r-jupyter.display
 mamba activate xeus-r-demo
 jupyter lab
 ```
