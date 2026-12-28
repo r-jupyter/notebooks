@@ -12,9 +12,11 @@ in your browser, with nothing to install: R runs in
 | [Tables and HTML](#tables-and-html) | 1.0.0 | jupyter.display, dplyr |
 | [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
 | [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
+| [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
-*Run* menu.
+*Run* menu. For *R errors as panels*, run them one at a time: in JupyterLite,
+running them all stops at the first error.
 
 ## The notebooks
 
@@ -122,6 +124,28 @@ pixi run jupyter lab statusbar.ipynb
 It needs jupyter.statusbar, `r-jupyter.statusbar` on conda-forge, and the JupyterLab
 extension `jupyterlab-r-statusbar`.
 
+### R errors as panels
+
+Errors as panels in JupyterLab, with what caused them and the calls that led there,
+and the last one again, with `last_error()`. From the article *R errors as panels:
+jupyterlab-r-errors and jupyter.errors 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=errors.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge errors-demo
+cd errors-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-errors r-jupyter.errors r-dplyr
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/errors.ipynb
+pixi run jupyter lab errors.ipynb
+```
+
+It needs jupyter.errors and dplyr, `r-jupyter.errors` and `r-dplyr` on conda-forge,
+and the JupyterLab extension `jupyterlab-r-errors`.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
@@ -129,7 +153,7 @@ The packages are on conda-forge, so mamba or conda work too. For example:
 ```bash
 mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
   r-jupyter.display r-jupyter.notifications jupyterlab-r-notifications \
-  r-jupyter.statusbar jupyterlab-r-statusbar
+  r-jupyter.statusbar jupyterlab-r-statusbar r-jupyter.errors jupyterlab-r-errors
 mamba activate xeus-r-demo
 jupyter lab
 ```

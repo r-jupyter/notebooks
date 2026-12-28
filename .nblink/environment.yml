@@ -15,7 +15,11 @@ dependencies:
   - jupyterlab-r-notifications=0.1.0
   - r-jupyter.statusbar=0.1.0
   - jupyterlab-r-statusbar=0.1.0
+  - r-jupyter.errors=0.1.0
+  - jupyterlab-r-errors=0.1.0
   - r-dplyr
+  - r-cli
+  - r-rlang
   - r-htmltools
   - r-ggplot2
   - r-munsell
