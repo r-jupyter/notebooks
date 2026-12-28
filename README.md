@@ -9,6 +9,9 @@ in your browser, with nothing to install: R runs in
 | --- | --- | --- |
 | [Color palettes](#color-palettes) | 1.0.0 | hera |
 | [xeus-r 1.0.0](#xeus-r-100) | 1.0.0 | dplyr, ggplot2 |
+| [Tables and HTML](#tables-and-html) | 1.0.0 | jupyter.display, dplyr |
+| [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
+| [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
 | [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
@@ -57,6 +60,70 @@ pixi run jupyter lab xeus-r.ipynb
 
 It needs dplyr and ggplot2: `r-dplyr` and `r-ggplot2` on conda-forge.
 
+### Tables and HTML
+
+Data frames, tibbles and matrices as tables, HTML made with htmltools, and a
+representation of your own, with jupyter.display. From the article *jupyter.display 0.1.0: your data frames as tables*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=tables.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge tables-demo
+cd tables-demo
+pixi add xeus-r=1.0.0 jupyterlab r-jupyter.display r-dplyr
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/tables.ipynb
+pixi run jupyter lab tables.ipynb
+```
+
+It needs jupyter.display and dplyr: `r-jupyter.display` and `r-dplyr` on conda-forge.
+
+### Notifications from R
+
+What R code says while a cell runs, with JupyterLab's own notifications: news, progress,
+and a question with buttons. From the article *Notifications from R:
+jupyter.notifications and jupyterlab-r-notifications 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=notifications.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge notifications-demo
+cd notifications-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-notifications r-jupyter.notifications
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/notifications.ipynb
+pixi run jupyter lab notifications.ipynb
+```
+
+It needs jupyter.notifications, `r-jupyter.notifications` on conda-forge, and the
+JupyterLab extension `jupyterlab-r-notifications`.
+
+### R in the status bar
+
+What R code is doing, in JupyterLab's status bar, while a cell runs: a text, a small
+progress bar, and items that go when the function that made them ends. From the article *R
+in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=statusbar.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge statusbar-demo
+cd statusbar-demo
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-statusbar r-jupyter.statusbar
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/statusbar.ipynb
+pixi run jupyter lab statusbar.ipynb
+```
+
+It needs jupyter.statusbar, `r-jupyter.statusbar` on conda-forge, and the JupyterLab
+extension `jupyterlab-r-statusbar`.
+
 ### R errors as panels
 
 Errors as panels in JupyterLab, with what caused them and the calls that led there,
@@ -85,7 +152,8 @@ The packages are on conda-forge, so mamba or conda work too. For example:
 
 ```bash
 mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
-  jupyterlab-r-errors r-jupyter.errors
+  r-jupyter.display r-jupyter.notifications jupyterlab-r-notifications \
+  r-jupyter.statusbar jupyterlab-r-statusbar r-jupyter.errors jupyterlab-r-errors
 mamba activate xeus-r-demo
 jupyter lab
 ```
