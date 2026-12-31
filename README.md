@@ -13,6 +13,7 @@ in your browser, with nothing to install: R runs in
 | [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
 | [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
 | [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr |
+| [Progress of R code](#progress-of-r-code) | 1.0.0 | jupyter.progress, jupyter.notifications, jupyter.statusbar, purrr, htmltools |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
 *Run* menu. For *R errors as panels*, run them one at a time: in JupyterLite,
@@ -146,6 +147,30 @@ pixi run jupyter lab errors.ipynb
 It needs jupyter.errors and dplyr, `r-jupyter.errors` and `r-dplyr` on conda-forge,
 and the JupyterLab extension `jupyterlab-r-errors`.
 
+### Progress of R code
+
+How far R code got while it runs: on the cell, in a notification, in the status bar, or
+your own way, with a handler that shows HTML. From the article *How far along? jupyter.progress and
+jupyterlab-r-progress 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=progress.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge progress-demo
+cd progress-demo
+pixi add xeus-r=1.0.0 jupyterlab r-jupyter.progress jupyterlab-r-progress \
+  r-jupyter.notifications jupyterlab-r-notifications \
+  r-jupyter.statusbar jupyterlab-r-statusbar r-purrr r-htmltools
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/progress.ipynb
+pixi run jupyter lab progress.ipynb
+```
+
+It needs jupyter.progress, jupyter.notifications and jupyter.statusbar, each with its
+JupyterLab extension, and purrr and htmltools, all on conda-forge.
+
 ### Use another tool than Pixi
 
 The packages are on conda-forge, so mamba or conda work too. For example:
@@ -153,7 +178,8 @@ The packages are on conda-forge, so mamba or conda work too. For example:
 ```bash
 mamba create -n xeus-r-demo -c conda-forge xeus-r=1.0.0 jupyterlab r-dplyr r-ggplot2 \
   r-jupyter.display r-jupyter.notifications jupyterlab-r-notifications \
-  r-jupyter.statusbar jupyterlab-r-statusbar r-jupyter.errors jupyterlab-r-errors
+  r-jupyter.statusbar jupyterlab-r-statusbar r-jupyter.errors jupyterlab-r-errors \
+  r-jupyter.progress jupyterlab-r-progress r-purrr r-htmltools
 mamba activate xeus-r-demo
 jupyter lab
 ```

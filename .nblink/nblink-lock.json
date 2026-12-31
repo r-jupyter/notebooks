@@ -11,10 +11,13 @@
     "jupyterlab-r-statusbar=0.1.0",
     "r-jupyter.errors=0.1.0",
     "jupyterlab-r-errors=0.1.0",
+    "r-jupyter.progress=0.1.0",
+    "jupyterlab-r-progress=0.1.0",
     "r-dplyr",
     "r-cli",
     "r-rlang",
     "r-htmltools",
+    "r-purrr",
     "r-ggplot2",
     "r-munsell",
     "r-colorspace"
@@ -42,6 +45,30 @@
     ]
   },
   "packages": {
+    "jupyterlab-r-progress-0.1.0-pyh5ded981_0.conda": {
+      "name": "jupyterlab-r-progress",
+      "build": "pyh5ded981_0",
+      "version": "0.1.0",
+      "subdir": "noarch",
+      "channel": "conda-forge",
+      "hash": {
+        "md5": "0619a5eb64f222ca0a6688347344f3bf",
+        "sha256": "c358a10b595cd0e0cd6d441b1df2a795eb647fd4fa85f7ac5544199019353c75"
+      },
+      "size": 28248
+    },
+    "r-jupyter.progress-0.1.0-hc364b38_0.conda": {
+      "name": "r-jupyter.progress",
+      "build": "hc364b38_0",
+      "version": "0.1.0",
+      "subdir": "noarch",
+      "channel": "conda-forge",
+      "hash": {
+        "md5": "380d948957c9dc7cd1e7bbaa671c34dd",
+        "sha256": "7811332282e37bcf1f136b987d2dc3b0c461a71c74aa1ed292d6b71b14fea368"
+      },
+      "size": 118128
+    },
     "jupyterlab-r-errors-0.1.0-pyh5ded981_0.conda": {
       "name": "jupyterlab-r-errors",
       "build": "pyh5ded981_0",
@@ -209,6 +236,18 @@
         "sha256": "35e71e8061c079dc40e35b0e626b7ef997896dc00857c4379e535707a5130a4d"
       },
       "size": 258913
+    },
+    "r-purrr-1.2.2-r46h4d17a87_1.conda": {
+      "name": "r-purrr",
+      "build": "r46h4d17a87_1",
+      "version": "1.2.2",
+      "subdir": "emscripten-wasm32",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "hash": {
+        "md5": "7fa664fcc746a8bb186767d6f164380e",
+        "sha256": "91cbf213fd8be6f352a37ee20762adade031e90cc911ea147ab806deff4c8af2"
+      },
+      "size": 457275
     },
     "r-ggplot2-4.0.5-r46h9cad52b_1.conda": {
       "name": "r-ggplot2",
@@ -582,6 +621,18 @@
       },
       "size": 50881
     },
+    "r-progressr-1.2.0-r46hacb3a79_0.conda": {
+      "name": "r-progressr",
+      "build": "r46hacb3a79_0",
+      "version": "1.2.0",
+      "subdir": "noarch",
+      "channel": "conda-forge",
+      "hash": {
+        "md5": "d126e4257d7693e6c00ad90af8edcf0c",
+        "sha256": "df20d86588da28a3a0e448e021cd43ccb8be76033d18ced535bcf58f7d5722a4"
+      },
+      "size": 581410
+    },
     "r-glue-1.8.1-r46hde8abe3_1.conda": {
       "name": "r-glue",
       "build": "r46hde8abe3_1",
@@ -680,5 +731,5 @@
     }
   },
   "pipPackages": {},
-  "id": "73090587151991"
+  "id": "2524209085153221"
 }
