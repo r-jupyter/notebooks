@@ -161,6 +161,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/jupyter_server_terminals-0.5.4-pyhcf101f3_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-errors-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-notifications-0.1.0-pyh5ded981_0.conda
+      - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-progress-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-statusbar-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab_pygments-0.3.0-pyhd8ed1ab_2.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlite-core-0.9.0-pyh5ded981_0.conda
@@ -260,6 +261,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/jupyter_server_terminals-0.5.4-pyhcf101f3_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-errors-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-notifications-0.1.0-pyh5ded981_0.conda
+      - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-progress-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-statusbar-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlab_pygments-0.3.0-pyhd8ed1ab_2.conda
       - conda: https://prefix.dev/conda-forge/noarch/jupyterlite-core-0.9.0-pyh5ded981_0.conda
@@ -452,12 +454,14 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.display-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.errors-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.notifications-0.1.0-hc364b38_0.conda
+      - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.progress-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.statusbar-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-labeling-0.4.3-r46hacb3a79_3.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-lifecycle-1.0.5-r46hacb3a79_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-munsell-0.5.1-r46hacb3a79_3.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-pillar-1.11.1-r46hacb3a79_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-pkgconfig-2.0.3-r46hacb3a79_6.conda
+      - conda: https://prefix.dev/conda-forge/noarch/r-progressr-1.2.0-r46hacb3a79_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-r6-2.6.1-r46hacb3a79_2.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-rcolorbrewer-1.1_3-r46h9cad52b_5.conda
       - conda: https://prefix.dev/conda-forge/noarch/r-scales-1.4.0-r46hacb3a79_2.conda
@@ -479,6 +483,7 @@ environments:
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-jsonlite-2.1.0-r46hd8a810e_0.conda
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-magrittr-2.0.5-r46h4d17a87_0.tar.bz2
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-main-module-abi-0.1.0-vanilla_ha99ebfa_1.conda
+      - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-purrr-1.2.2-r46h4d17a87_1.conda
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-rlang-1.3.0-r46hde8abe3_1.conda
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-s7-1.0.1-r46h4d17a87_0.conda
       - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-tibble-3.3.1-r46h4d17a87_1.conda
@@ -2552,6 +2557,19 @@ packages:
   run_exports: {}
   size: 26308
   timestamp: 1798408473926
+- conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-progress-0.1.0-pyh5ded981_0.conda
+  sha256: c358a10b595cd0e0cd6d441b1df2a795eb647fd4fa85f7ac5544199019353c75
+  md5: 0619a5eb64f222ca0a6688347344f3bf
+  depends:
+  - python >=3.11
+  - xeus-r >=1.0.0
+  - python
+  constrains:
+  - jupyterlab >=4.0.0,<5
+  license: BSD-3-Clause
+  run_exports: {}
+  size: 28248
+  timestamp: 1798728473706
 - conda: https://prefix.dev/conda-forge/noarch/jupyterlab-r-statusbar-0.1.0-pyh5ded981_0.conda
   sha256: ab31e3521c9903000b152ecd7d34c9c5f4b3f1229bb4a1f9f6c60596515948e0
   md5: 2897fe4e6c423bfa4ab8cbbff157591d
@@ -3080,6 +3098,21 @@ packages:
   run_exports: {}
   size: 115927
   timestamp: 1798408113327
+- conda: https://prefix.dev/conda-forge/noarch/r-jupyter.progress-0.1.0-hc364b38_0.conda
+  sha256: 7811332282e37bcf1f136b987d2dc3b0c461a71c74aa1ed292d6b71b14fea368
+  md5: 380d948957c9dc7cd1e7bbaa671c34dd
+  depends:
+  - r-base >=4.6
+  - r-cli
+  - r-hera >=1.0.0
+  - r-progressr >=0.15.0
+  - r-rlang
+  - r-base >=4.6,<4.7.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 118128
+  timestamp: 1798728639655
 - conda: https://prefix.dev/conda-forge/noarch/r-jupyter.statusbar-0.1.0-hc364b38_0.conda
   sha256: d5f4408154d148e3ab87c775b9dec1ac86dc1ef2b7d85f532124735bfb1c5fe8
   md5: 6f3af9487651f5eb2b8a0728b84f394c
@@ -3158,6 +3191,17 @@ packages:
   run_exports: {}
   size: 29557
   timestamp: 1796717936844
+- conda: https://prefix.dev/conda-forge/noarch/r-progressr-1.2.0-r46hacb3a79_0.conda
+  sha256: df20d86588da28a3a0e448e021cd43ccb8be76033d18ced535bcf58f7d5722a4
+  md5: d126e4257d7693e6c00ad90af8edcf0c
+  depends:
+  - r-base >=4.6,<4.7.0a0
+  - r-digest
+  license: GPL-3.0-or-later
+  license_family: GPL3
+  run_exports: {}
+  size: 581410
+  timestamp: 1797890272280
 - conda: https://prefix.dev/conda-forge/noarch/r-r6-2.6.1-r46hacb3a79_2.conda
   sha256: 7a38ff57a7c07d0554dc23f100c2d81ea68b6b73574d70d2d4e07f65af45a41a
   md5: d4e61ba7d43fca0363d4b38f80bcebb2
@@ -5378,6 +5422,23 @@ packages:
   run_exports: {}
   size: 3017
   timestamp: 1797929533471
+- conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-purrr-1.2.2-r46h4d17a87_1.conda
+  sha256: 91cbf213fd8be6f352a37ee20762adade031e90cc911ea147ab806deff4c8af2
+  md5: 7fa664fcc746a8bb186767d6f164380e
+  attestations_sha256: 6abcbf72cea0e03aae3fbc45a6d92a529349e4d3230d74bb133330fffce929a3
+  depends:
+  - r-cli >=3.6.3
+  - r-lifecycle >=1.0.4
+  - r-magrittr
+  - r-rlang
+  - r-vctrs
+  - emscripten-abi ==6.0.8
+  - r-base >=4.6,<4.7.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 457275
+  timestamp: 1797362571369
 - conda: https://prefix.dev/emscripten-forge/6x/emscripten-wasm32/r-rlang-1.3.0-r46hde8abe3_1.conda
   sha256: 810baba88ba1a643f0c18aa65b3a4a94a0a948cbb275cc5a055651477acc7b91
   md5: 3c70c1ae0f6ce33e51fe6f12b2f95d5f
