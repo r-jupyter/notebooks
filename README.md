@@ -14,10 +14,11 @@ in your browser, with nothing to install: R runs in
 | [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
 | [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr, ggplot2 |
 | [Progress of R code](#progress-of-r-code) | 1.0.0 | jupyter.progress, jupyter.notifications, jupyter.statusbar, purrr, htmltools |
+| [Links that run code](#links-that-run-code) | 1.0.0 | jupyter.run, cli |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
-*Run* menu. For *R errors as panels*, run them one at a time: in JupyterLite,
-running them all stops at the first error.
+*Run* menu. For *R errors as panels* and *Links that run code*, run them one at
+a time: in JupyterLite, running them all stops at the first error.
 
 ## The notebooks
 
@@ -171,6 +172,28 @@ pixi run jupyter lab progress.ipynb
 
 It needs jupyter.progress, jupyter.notifications and jupyter.statusbar, each with its
 JupyterLab extension, and purrr and htmltools, all on conda-forge.
+
+### Links that run code
+
+The code that messages and errors say to run, as links: a click runs it in a new cell. And
+your own links, with `run_link()`. From the article *Click to run: jupyter.run 0.1.0*.
+
+**In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=run.ipynb). The packages are
+already there.
+
+**On your computer**, with [Pixi](https://pixi.sh):
+
+```bash
+pixi init --channel conda-forge run-demo
+cd run-demo
+pixi add xeus-r=1.0.0 jupyterlab r-jupyter.run jupyterlab-r-run jupyterlab-r-errors r-cli
+curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/run.ipynb
+pixi run jupyter lab run.ipynb
+```
+
+It needs jupyter.run and its JupyterLab extension, `jupyterlab-r-run`, cli, and the
+extension that shows errors as panels, `jupyterlab-r-errors` 0.2.0 or later, all on
+conda-forge.
 
 ### Use another tool than Pixi
 
