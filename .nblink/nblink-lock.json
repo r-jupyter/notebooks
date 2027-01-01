@@ -10,7 +10,7 @@
     "r-jupyter.statusbar=0.1.0",
     "jupyterlab-r-statusbar=0.1.0",
     "r-jupyter.errors=0.1.0",
-    "jupyterlab-r-errors=0.1.0",
+    "jupyterlab-r-errors=0.2.0",
     "r-jupyter.progress=0.1.0",
     "jupyterlab-r-progress=0.1.0",
     "r-dplyr",
@@ -69,17 +69,17 @@
       },
       "size": 118128
     },
-    "jupyterlab-r-errors-0.1.0-pyh5ded981_0.conda": {
+    "jupyterlab-r-errors-0.2.0-pyh5ded981_0.conda": {
       "name": "jupyterlab-r-errors",
       "build": "pyh5ded981_0",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "subdir": "noarch",
       "channel": "conda-forge",
       "hash": {
-        "md5": "ebe0717a3a3a01dea752b2e6b1165e5b",
-        "sha256": "4efb0122358d603df0d64183f4943c6286a8634f0ba42ba7bcb5ba1d5fc810e3"
+        "md5": "b5641fb5389b1c8c2d9c39cab973895c",
+        "sha256": "8179b13ec2c2134bbd1e87800e52f9420eba55fa067a77beb9b7d984534721dc"
       },
-      "size": 27639
+      "size": 34235
     },
     "r-jupyter.errors-0.1.0-hc364b38_0.conda": {
       "name": "r-jupyter.errors",
@@ -731,5 +731,5 @@
     }
   },
   "pipPackages": {},
-  "id": "2524209085153221"
+  "id": "4096667144595382"
 }

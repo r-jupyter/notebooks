@@ -19,7 +19,7 @@ jupyterlite-xeus = "*"
 # JupyterLite takes the JupyterLab extensions installed here.
 jupyterlab-r-notifications = "=0.1.0"
 jupyterlab-r-statusbar = "=0.1.0"
-jupyterlab-r-errors = "=0.1.0"
+jupyterlab-r-errors = "=0.2.0"
 jupyterlab-r-progress = "=0.1.0"
 python = "*"
 
