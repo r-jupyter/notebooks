@@ -22,6 +22,7 @@ environments:
     packages:
       linux-64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/jupyterlab-r-errors-0.2.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/jupyterlab-r-run-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://prefix.dev/conda-forge/linux-64/argon2-cffi-bindings-26.2.0-py315hb246bd9_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3.conda
@@ -221,6 +222,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/websocket-client-1.9.2-pyh5ded981_1.conda
       osx-arm64:
       - conda: https://conda.anaconda.org/conda-forge/noarch/jupyterlab-r-errors-0.2.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/jupyterlab-r-run-0.1.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
       - conda: https://prefix.dev/conda-forge/noarch/_r-mutex-1.0.1-anacondar_1.tar.bz2
       - conda: https://prefix.dev/conda-forge/noarch/annotated-doc-0.0.7-pyh5ded981_0.conda
@@ -442,6 +444,7 @@ environments:
     - url: https://conda.anaconda.org/conda-forge/
     packages:
       emscripten-wasm32:
+      - conda: https://conda.anaconda.org/conda-forge/noarch/r-jupyter.run-0.1.0-hc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/font-ttf-dejavu-2.37-hd8ed1ab_1.tar.bz2
       - conda: https://prefix.dev/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hc364b38_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/nlohmann_json-abi-3.12.0-h0f90c79_2.conda
@@ -507,6 +510,33 @@ packages:
   run_exports: {}
   size: 34235
   timestamp: 1798809727597
+- conda: https://conda.anaconda.org/conda-forge/noarch/jupyterlab-r-run-0.1.0-pyh5ded981_0.conda
+  sha256: 1d59154da59f81e3bca70b38a582928ec4c5c4fc34fdf3463a17c364889364e6
+  md5: 9a574e5f5c67c449ca1fc70215e33ef9
+  depends:
+  - python >=3.11
+  - xeus-r >=1.0.0
+  - python
+  constrains:
+  - jupyterlab >=4.0.0,<5
+  license: BSD-3-Clause
+  run_exports: {}
+  size: 25056
+  timestamp: 1798834196584
+- conda: https://conda.anaconda.org/conda-forge/noarch/r-jupyter.run-0.1.0-hc364b38_0.conda
+  sha256: b7711ab498b04a45e8273a727b2cca112de75e06151f81662623c42b1a65519e
+  md5: b2f92c17578af437135e298f72370733
+  depends:
+  - r-base >=4.6
+  - r-cli
+  - r-hera >=1.0.0
+  - r-rlang
+  - r-base >=4.6,<4.7.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 70875
+  timestamp: 1798834032858
 - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   build_number: 20
   sha256: 1dd3fffd892081df9726d7eb7e0dea6198962ba775bd88842135a4ddb4deb3c9
