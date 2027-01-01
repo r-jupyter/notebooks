@@ -12,7 +12,7 @@ in your browser, with nothing to install: R runs in
 | [Tables and HTML](#tables-and-html) | 1.0.0 | jupyter.display, dplyr |
 | [Notifications from R](#notifications-from-r) | 1.0.0 | jupyter.notifications |
 | [R in the status bar](#r-in-the-status-bar) | 1.0.0 | jupyter.statusbar |
-| [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr |
+| [R errors as panels](#r-errors-as-panels) | 1.0.0 | jupyter.errors, dplyr, ggplot2 |
 | [Progress of R code](#progress-of-r-code) | 1.0.0 | jupyter.progress, jupyter.notifications, jupyter.statusbar, purrr, htmltools |
 
 Run the cells in order, with Shift+Enter, or all at once from JupyterLab's
@@ -128,8 +128,9 @@ extension `jupyterlab-r-statusbar`.
 ### R errors as panels
 
 Errors as panels in JupyterLab, with what caused them and the calls that led there,
-and the last one again, with `last_error()`. From the article *R errors as panels:
-jupyterlab-r-errors and jupyter.errors 0.1.0*.
+and the last one again, with `last_error()`. From the articles *R errors as panels:
+jupyterlab-r-errors and jupyter.errors 0.1.0* and *Errors, in order:
+jupyterlab-r-errors 0.2.0*.
 
 **In your browser**: [open it in JupyterLite](https://paon.science/notebooks/1.0.0/lab/index.html?path=errors.ipynb). The packages are
 already there.
@@ -139,13 +140,13 @@ already there.
 ```bash
 pixi init --channel conda-forge errors-demo
 cd errors-demo
-pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-errors r-jupyter.errors r-dplyr
+pixi add xeus-r=1.0.0 jupyterlab jupyterlab-r-errors=0.2.0 r-jupyter.errors r-dplyr r-ggplot2
 curl -LO https://raw.githubusercontent.com/r-jupyter/notebooks/main/1.0.0/files/errors.ipynb
 pixi run jupyter lab errors.ipynb
 ```
 
-It needs jupyter.errors and dplyr, `r-jupyter.errors` and `r-dplyr` on conda-forge,
-and the JupyterLab extension `jupyterlab-r-errors`.
+It needs jupyter.errors, dplyr and ggplot2, `r-jupyter.errors`, `r-dplyr` and
+`r-ggplot2` on conda-forge, and the JupyterLab extension `jupyterlab-r-errors`.
 
 ### Progress of R code
 
